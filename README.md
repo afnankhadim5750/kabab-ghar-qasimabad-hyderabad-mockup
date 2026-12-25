@@ -1,6 +1,6 @@
 # Kabab Ghar
 
-Demo website concept for **Kabab Ghar** — Qasimabad, Hyderabad.
+Demo website concept for **Kabab Ghar** — Hyderabad.
 
 Live preview: https://kabab-ghar-qasimabad-hyderabad-mockup.netlify.app
 
